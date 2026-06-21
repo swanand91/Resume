@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 3px solid #0077b6;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #0077b6;
+    font-size: 38px;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+.contact,
+.links {
+    margin-top: 12px;
+}
+
+.contact span,
+.links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #555;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #0077b6;
+    border-left: 5px solid #0077b6;
+    padding-left: 10px;
+    margin-bottom: 12px;
+}
+
+.job,
+.project {
+    margin-bottom: 15px;
+}
+
+.job h3,
+.project h3 {
+    color: #222;
+}
+
+.job span {
+    color: #777;
+    font-size: 14px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+}
